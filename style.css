@@ -1,0 +1,283 @@
+/* =========================
+   STYLE GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   BARRE DE NAVIGATION
+========================= */
+
+header {
+    background-color: #101d35;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+
+/* =========================
+   ACCUEIL
+========================= */
+
+.accueil {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+    gap: 40px;
+    background-color: #e8efff;
+}
+
+.presentation {
+    max-width: 600px;
+}
+
+.bienvenue {
+    color: #2563eb;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.presentation h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.presentation h1 span {
+    color: #2563eb;
+}
+
+.presentation h2 {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.presentation p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   PHOTOGRAPHIE
+========================= */
+
+.photo-container {
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+}
+
+.photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   BOUTONS
+========================= */
+
+.bouton {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background-color: #1e40af;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    padding: 60px 10%;
+    margin: 30px auto;
+    max-width: 1100px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    color: #1d4ed8;
+    font-size: 28px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 10px;
+}
+
+.section p {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   CARTES DE COMPETENCES
+========================= */
+
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.carte {
+    background-color: #eff6ff;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.carte h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.carte:hover {
+    transform: translateY(-7px);
+    background-color: #dbeafe;
+}
+
+
+/* =========================
+   LISTES
+========================= */
+
+ol {
+    padding-left: 25px;
+}
+
+ol li {
+    margin-bottom: 12px;
+}
+
+
+/* =========================
+   LIENS
+========================= */
+
+.section a:not(.bouton) {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.section a:not(.bouton):hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   PIED DE PAGE
+========================= */
+
+footer {
+    background-color: #101d35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+
+/* =========================
+   ADAPTATION AUX TELEPHONES
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .accueil {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    .presentation h1 {
+        font-size: 28px;
+    }
+
+    .photo-container {
+        width: 200px;
+        height: 200px;
+    }
+
+    .cartes {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 35px 7%;
+        margin: 20px 12px;
+    }
+
+}
